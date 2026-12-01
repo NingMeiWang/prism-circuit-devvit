@@ -1,0 +1,34 @@
+{
+  "name": "prism-circuit-devvit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PRISM CIRCUIT — Daily Optical Logic & Beam-Routing Puzzle for Reddit Devvit Web (Reddit Game of the Day Hackathon 2026)",
+  "type": "module",
+  "scripts": {
+    "dev:client": "vite --port 5181",
+    "build:client": "vite build",
+    "build:server": "esbuild src/server/index.ts --bundle --platform=node --target=node20 --format=cjs --outfile=dist/server/index.cjs --external:@devvit/web",
+    "build": "npm run build:client && npm run build:server",
+    "preview:local": "npx tsx src/server/local-preview.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "deploy": "devvit upload"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "esbuild": "^0.24.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  }
+}
