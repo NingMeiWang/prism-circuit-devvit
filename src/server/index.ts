@@ -311,7 +311,7 @@ export function createPrismApp(storePromise: Promise<StoreAdapter> = createStore
     try {
       const store = await storePromise;
       const created = await store.createDailyPost(dateKeyFromDate());
-      res.json({ showToast: `Published ${created.title}`, ...created });
+      res.json({ showToast: `Published ${created.title}` });
     } catch (err: any) {
       res.status(500).json({ showToast: `Failed: ${err?.message}` });
     }
