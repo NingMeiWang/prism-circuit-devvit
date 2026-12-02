@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developers.reddit.com/schema/devvit.json",
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
   "name": "prism-circuit-daily",
   "post": {
     "dir": "dist/client",
@@ -18,7 +18,9 @@
     "redis": true,
     "reddit": {
       "enable": true,
-      "asUser": ["SUBMIT_COMMENT"]
+      "asUser": [
+        "SUBMIT_COMMENT"
+      ]
     }
   },
   "scheduler": {
@@ -39,5 +41,8 @@
         "endpoint": "/internal/menu/create-post"
       }
     ]
+  },
+  "dev": {
+    "subreddit": "prism_circuit_da_dev2"
   }
 }
